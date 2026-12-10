@@ -1,6 +1,6 @@
 # ¡Hola! Soy Juan Andrés Serna Castro 👋
 
-**Estudiante de Ingeniería de Sistemas en la Universidad del Valle · Desarrollador de software Full Stack**  
+**Estudiante de Tecnologia en Desarrollo de Software en la Universidad del Valle · Desarrollador de software Full Stack**  
 Cali, Colombia · Actualmente realizo mis prácticas profesionales en desarrollo de software.
 
 Me interesa construir soluciones que conecten necesidades reales con aplicaciones mantenibles: desde la interfaz y las APIs hasta la lógica de negocio y la base de datos. He trabajado con sistemas empresariales, aplicaciones web y proyectos académicos de integración con IA.
