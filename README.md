@@ -1,85 +1,73 @@
+# ¡Hola! Soy Juan Andrés Serna Castro 👋
 
-# ¡Hola, soy Juan Andrés Serna Castro! 👋 
+**Estudiante de Ingeniería de Sistemas en la Universidad del Valle · Desarrollador de software Full Stack**  
+Cali, Colombia · Actualmente realizo mis prácticas profesionales en desarrollo de software.
 
-```javascript
-const dev = {
-    name: 'Juan Andrés Serna Castro',
-    role: 'Full Stack Developer | CS Student',
-    location: 'Cali, Colombia 🇨🇴',
-    education: 'Universidad del Valle (6to Semestre)',
-    focus: ['Backend Architecture', 'Interactive Frontend', 'AI Integration'],
-    status: '🔍 Buscando Oportunidades de Práctica Profesional'
-};
+Me interesa construir soluciones que conecten necesidades reales con aplicaciones mantenibles: desde la interfaz y las APIs hasta la lógica de negocio y la base de datos. He trabajado con sistemas empresariales, aplicaciones web y proyectos académicos de integración con IA.
 
-```
+## Experiencia profesional
 
----
+### NomiPlus · Asistencia y soporte a procesos de nómina
 
-## 👨‍💻 Sobre Mí
+Sistema empresarial en desarrollo para centralizar procesos de Recursos Humanos: importación y depuración de marcaciones biométricas, programación de turnos, cálculo de horas trabajadas y gestión de novedades. La liquidación de nómina forma parte del alcance futuro; no se presenta como una función ya implementada.
 
-* 🎓 **Estudiante de Ingeniería de Sistemas** en la Universidad del Valle (6to semestre) y **Bachiller Técnico en Desarrollo de Software** (SENA / Comfandi).
-* 💻 Apasionado por construir aplicaciones web completas, escalables y con arquitecturas cliente-servidor sólidas.
-* 🤖 Me encanta integrar soluciones emergentes de **Inteligencia Artificial** (API de Gemini) para resolver problemas del mundo real.
-* 🧪 Enfoque riguroso en pruebas de APIs con **Postman/Swagger**, manejo de estado global con **Zustand** y seguridad de datos.
-* 🛠️ Con bases en **Linux**, ciberseguridad y virtualización.
+**Mi trabajo:** análisis de requerimientos, arquitectura e integración Full Stack; desarrollo de interfaces, APIs REST y lógica de negocio en Oracle; procesamiento de archivos de marcaciones; seguridad, permisos, transacciones y pruebas integrales.
 
----
+**Stack:** React · JavaScript · Node.js · Express · Oracle Database · SQL · PL/SQL · node-oracledb · SQL*Loader · JWT · cookies HttpOnly
 
-## 🛠️ Stack Tecnológico
+El código de implementación es privado por confidencialidad empresarial. [Descripción del proyecto](https://github.com/juzer1711/Nomiplus)
 
-| Categoria | Tecnologías & Herramientas |
-| --- | --- |
-| **Lenguajes** | `Java` `Python` `JavaScript` `SQL` `HTML5/CSS3` |
-| **Backend** | `Spring Boot` `Django` `Node.js` `REST APIs` `WebSockets` |
-| **Frontend** | `React` `Material UI (MUI)` `Zustand` |
-| **Bases de Datos & Cloud** | `Supabase (PostgreSQL)` `Firebase / Firestore` `Render` `Vercel` |
-| **Herramientas & DevOps** | `Git` `GitHub` `Postman` `Swagger` `Linux` `VirtualBox` `Kali Linux` |
+### MoliPlus · Programación de producción textil
 
----
+Aplicación empresarial para administrar parámetros textiles, distribuir rollos entre molinetes, estimar metros y tiempos de giro, y generar órdenes de trabajo con reportes PDF.
 
-## 🚀 Proyectos Destacados (Portafolio)
+**Mi trabajo:** desarrollo e integración de módulos de administración y producción, procedimientos PL/SQL, validaciones de negocio, permisos y reportes; integración entre la aplicación web, la API y Oracle.
 
-### 🏪 1. Sistema POS (Punto de Venta) - Full Stack
+**Stack:** React · Vite · React Router · Material UI · Axios · JavaScript · Node.js · Express · Oracle Database · PL/SQL · JWT · jsPDF
 
-Sistema empresarial local enfocado en la gestión comercial y control operativo.
+El código de implementación es privado por confidencialidad empresarial. [Descripción del proyecto](https://github.com/juzer1711/Moliplus)
 
-* **Stack:** Spring Boot, React, Material UI, Supabase (PostgreSQL), Gemini API, Postman.
-* **Key Features:** Control de inventario en tiempo real, roles de acceso (Admin/Cajero), movimientos de caja, auditoría mediante logs de usabilidad e **integración de un Chatbot inteligente con la API de Gemini** entrenado para responder dudas del negocio consultando la base de datos.
-* **Estado:** 💻 Local | 📦 [Ver Código en GitHub](https://github.com/juzer1711/SistemaPOSJCSV2.git)
+## Proyectos destacados
 
-### 💬 2. Plataforma de Comunicación en Tiempo Real
+### [IdeaBoost](https://github.com/juzer1711/IdeaBoost) · Proyecto académico
 
-Aplicación interactiva inspirada en Discord/Meet para la interacción en salas virtuales.
+Miniaplicación web que integra la API de Gemini para generar tres ideas creativas a partir de una necesidad y permitir solicitar variaciones. Desarrollada como MVP enfocado en ideación y UX Writing; no entrena modelos ni guarda historial.
 
-* **Stack:** Node.js, React, WebSockets, Firebase Auth, Firestore, Zustand.
-* **Key Features:** Autenticación social con Google, actualización inmediata de canales/mensajes, gestión eficiente del estado global y **transmisión/compartición de pantalla en tiempo real mediante WebSockets**.
-* **Estado:** 🚀 [Ver Aplicación en Vivo](https://salon-estudio-frontend.vercel.app/) | 📦 [Ver Código en GitHub](https://github.com/juzer1711/salon_estudio_frontend.git)
+**Stack:** React · Node.js · Express · API de Gemini  
+[Aplicación en Vercel](https://idea-boost-tawny.vercel.app/) · [API en Render](https://ideaboost-xwsi.onrender.com)
 
-### 📅 3. Planificador de Actividades Académicas
+### [Roomix](https://github.com/juzer1711/Roomix) · Salas de estudio colaborativas
 
-Plataforma web de productividad para la gestión del tiempo y carga académica estudiantil.
+Aplicación web para crear salas, conversar y reunirse con otras personas mediante chat, audio, video y pantalla compartida. WebRTC gestiona los medios; Socket.IO coordina la comunicación en tiempo real.
 
-* **Stack:** Django, Python, React, Supabase, CSS3, Postman.
-* **Key Features:** Arquitectura REST probada con Postman y lógica backend personalizada para el desglose dinámico de tareas complejas en múltiples subtareas.
-* **Estado:** 🚀 [Ver Aplicación en Vivo](https://planificador-estudios-frontend.vercel.app/) | 📦 [Ver Código en GitHub](https://github.com/juzer1711/MiniProyectoI.git)
+**Stack:** React · TypeScript · Node.js · Express · Firebase Authentication · Firestore · Socket.IO · WebRTC  
+[Demo en Vercel](https://salon-estudio-frontend.vercel.app/) · [Frontend](https://github.com/juzer1711/salon_estudio_frontend) · [Backend](https://github.com/juzer1711/salon_estudio_backend)
 
----
+### [Planificador de Estudios](https://github.com/juzer1711/Planificador_Estudios) · Proyecto académico en equipo
 
-## 📈 GitHub Stats
+Aplicación web para organizar actividades y subtareas, seguir avances, visualizar fechas en un calendario y recibir recomendaciones para distribuir la carga de estudio.
 
----
+**Stack:** React · JavaScript · Django REST Framework · Python · PostgreSQL · Supabase  
+[Demo en Vercel](https://planificador-estudios-frontend.vercel.app/) · [API y documentación](https://planificador-estudios-backend-80p8.onrender.com/api/docs/) · [Frontend](https://github.com/Sepul11/planificador-estudios-frontend) · [Backend](https://github.com/CristianOspina03/planificador_estudios_backend)
 
-## 📬 ¡Conectemos!
+## Otros proyectos
 
-* **LinkedIn:** [linkedin.com/in/juan-serna](www.linkedin.com/in/juan-serna-5a148641b)
-* **Correo:** [juzer1711@gmail.com](https://www.google.com/search?q=mailto%3Ajuzer1711%40gmail.com)
-* **Ubicación:** Cali, Colombia 🇨🇴
+- **[DogApp 2](https://github.com/juzer1711/equipoSeis)** — aplicación Android académica para citas de mascotas. Mi aporte documentado incluye Splash y autenticación con Firebase; usé Kotlin, XML, MVVM, Hilt y pruebas unitarias. [DogApp anterior](https://github.com/Sepul11/DogApp).
+- **[Simulador educativo de emergencias](https://github.com/Sepul11/simulador-emergencias)** — proyecto académico en equipo con escenarios interactivos de sismo e incendio y herramientas para facilitar actividades educativas. React, Node.js, TypeScript y Supabase. [Demo](https://simulador-emergencias.vercel.app/).
+- **Sistema POS académico** — proyecto de punto de venta con frontend React y backend Spring Boot. [Frontend](https://github.com/juzer1711/SistemaPOSJCS_frontend) · [Backend](https://github.com/juzer1711/SistemaPOSJCS_backend) · [Versión demo anterior](https://github.com/juzer1711/SistemaPOSJCSDemo).
+- **[AgendaFlow](https://github.com/juzer1711/agendaflow)** — proyecto personal de aprendizaje para gestionar citas de barbería y consultar la próxima cita con Alexa. En desarrollo; requiere una base Oracle externa y no está listo para producción.
 
-```
-print("¡Gracias por visitar mi perfil! Siempre listo para aprender y colaborar en nuevos retos.")
+## Tecnologías y herramientas
 
-```
+- **Lenguajes:** Java · Python · JavaScript · TypeScript · Kotlin · SQL · PL/SQL
+- **Frontend:** React · Vite · React Router · Material UI · HTML · CSS
+- **Backend:** Node.js · Express · Spring Boot · Django REST Framework · APIs REST
+- **Datos y servicios:** Oracle Database · PostgreSQL · Firebase · Firestore · Supabase
+- **Seguridad e integración:** JWT · cookies HttpOnly · control de permisos · node-oracledb · SQL*Loader
+- **Herramientas:** Git · GitHub · Postman · Swagger · Oracle SQL Developer · Figma · Vercel · Render
 
-```
+## Conectemos
 
-```
+- **LinkedIn:** [Juan Serna](https://www.linkedin.com/in/juan-serna-5a148641b/)
+- **Correo:** [juzer1711@gmail.com](mailto:juzer1711@gmail.com)
+- **Ubicación:** Cali, Colombia
